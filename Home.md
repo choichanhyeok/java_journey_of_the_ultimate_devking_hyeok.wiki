@@ -1,0 +1,1 @@
+Welcome to the java_journey_of_the_ultimate_devking_hyeok wiki!
